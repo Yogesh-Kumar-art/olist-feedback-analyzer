@@ -1,0 +1,6 @@
+review_id,review_score,review_comment_message,gold_sentiment,gold_category,sentiment,primary_category,key_issue,needs_followup
+58dde20c53f73a1828b17d98e4d80a11,1,"Não recomendo a loja, estão anunciando tinta original Epson e não é. Uma falsificação quase perfeita. Revoltado devido a tentativa de ludibriar o consumidor. ",negative,wrong_or_missing_item,negative,product_quality,Seller is selling fake Epson ink instead of original.,True
+b6acb139437f17b1f3d1153eea3b69c3,1,Data de entrega era dia 27/03 e ate hoje não recebi nada.,negative,delivery_delay,negative,delivery_delay,Order has not been received past the delivery date.,True
+0d9d92adaf307d05e2a54228263baaeb,1,Quero devolver pois recebi algo que não pedi ,negative,wrong_or_missing_item,negative,wrong_or_missing_item,Received the wrong product and wants to return it,True
+bc0dbb89e5291ab0148b18f5abd3987b,1,Não recebi o produto nem satisfação da empresa quanto ao ocorrido. ,negative,delivery_delay,negative,delivery_delay,Product not received and no explanation provided by the company.,True
+68943d08a20deb9b08c7de80a0927214,1,"Produto veio correto, só achei muito pequeno. Não gostei por isso. Mas produto foi entregue no prazo tudo certinho. ",neutral,other,negative,product_quality,"Product was correct and delivered on time, but much smaller than expected.",False

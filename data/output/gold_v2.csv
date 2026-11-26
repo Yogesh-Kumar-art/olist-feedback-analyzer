@@ -1,0 +1,59 @@
+review_id,review_score,review_comment_message,gold_sentiment,gold_category,sentiment,primary_category,key_issue,needs_followup
+58dde20c53f73a1828b17d98e4d80a11,1,"Não recomendo a loja, estão anunciando tinta original Epson e não é. Uma falsificação quase perfeita. Revoltado devido a tentativa de ludibriar o consumidor. ",negative,wrong_or_missing_item,negative,product_quality,Store is selling counterfeit Epson ink instead of original product.,True
+b6acb139437f17b1f3d1153eea3b69c3,1,Data de entrega era dia 27/03 e ate hoje não recebi nada.,negative,delivery_delay,negative,delivery_delay,Item has not arrived past the delivery date.,True
+0d9d92adaf307d05e2a54228263baaeb,1,Quero devolver pois recebi algo que não pedi ,negative,wrong_or_missing_item,negative,wrong_or_missing_item,Customer received the wrong item and wants to return it.,True
+bc0dbb89e5291ab0148b18f5abd3987b,1,Não recebi o produto nem satisfação da empresa quanto ao ocorrido. ,negative,delivery_delay,negative,delivery_delay,Product not received and no explanation provided by the company.,True
+68943d08a20deb9b08c7de80a0927214,1,"Produto veio correto, só achei muito pequeno. Não gostei por isso. Mas produto foi entregue no prazo tudo certinho. ",neutral,other,neutral,product_quality,"Customer received the correct item on time, but disliked it because it was too small.",False
+6a097d332c73133f95dc0f13be8c91f5,1,A EMPRESA FAZ PROPAGANDA ENGANOSA EM SEU SITE. NÃO RECEBI A MERCADORIA COMPRADA. ESCREVI E-MAIL RECLAMANDO E SEQUER RECEBI UMA RESPOSTA DO MOTIVO DO ATRASO. ESTOU INDIGNADA COM A targaryen E COM A AMERICA,negative,delivery_delay,negative,delivery_delay,Did not receive the purchased goods and received no response to emails,True
+f774cb6dcf0a189de2c8935a9999e86f,1,Comprei há maia de 20 dias e não recebi produto e tão pouco me deram alguma satisfação. Já reclamei com as lojas lannister mas até agora ninguém me deu uma posição. UM ABSURDOOO!!!,negative,delivery_delay,negative,delivery_delay,Item not received after 20 days with no communication from seller,True
+5ad171e2befd146aac220f83acc3e019,1,Nao recomendo comprei uma cortina é veio só as varetas de colocar as cortinas,negative,wrong_or_missing_item,negative,wrong_or_missing_item,Ordered a curtain and received only the curtain rods.,True
+ab9b51dc7fbcdf74cf0eb0ee4b39256f,1,"Pelo código de rastreio que foi disponibilizado pra mim diz nem chegou na unidade do Correios do meu município
+Já passou do prazo de entrega.
+",negative,delivery_delay,negative,delivery_delay,Item has not arrived and delivery deadline has passed.,True
+1d3bf51d8d185552dec6a8ba44e7c1e4,1,"O tempo previsto para a entrega do produto dava para colocá-lo num lombo de burro e chegaria no prazo. Mesmo assim não cumpriram o prometido. Ridículo, sem desculpas. Péssimo serviço. Melhorem!!!!!!!!",negative,delivery_delay,negative,delivery_delay,Extremely late delivery and poor service,True
+ae780cf5942c31299d7c737468775027,2,Eu estava esperando um de moto e veio um de bicicleta,negative,wrong_or_missing_item,negative,wrong_or_missing_item,Received a bicycle item instead of a motorcycle item.,True
+7b50ba7a5dce6830597b7d729b440c9a,2,"Depois de um longo e árduo tempo, o produto foi entregue. Acho que ele veio de carroça.",negative,delivery_delay,negative,delivery_delay,Product took a very long time to be delivered.,False
+f042bb5075dfb84954525296fd81b347,2,Ainda não recebi o produto ,negative,delivery_delay,negative,delivery_delay,Customer has not received the product yet,True
+97e128c1f6c5237e418f577aea822340,2,"Produto chegou no prazo,porem, nao veio na medida correta.
+Tentei entrar em contato para troca ou devolucao e nao obtive nenhuma resposta.",negative,product_quality,negative,wrong_or_missing_item,Item arrived in wrong size and seller is not responding.,True
+ff73170d8a9deb95aa4814ddbec217b4,2,entregou faltando um produto,negative,wrong_or_missing_item,negative,wrong_or_missing_item,One product was missing from the delivery.,True
+db2ad68a772d476d92bae6d8c9a8eb18,2,"Produto recebido divergente ao comprado, gerando frustração e perda de oferta de outras opções analisadas.",negative,wrong_or_missing_item,negative,wrong_or_missing_item,Received the wrong product causing frustration and lost opportunities.,True
+8186bdc146b4f2d9b977c12a9df0fccd,2,"Atraso na entrega(a qual já possuía um prazo mais do que suficiente), logo não consigo avaliá-lo positivamente, muito menos opinar a favor da transportadora.",negative,delivery_delay,negative,delivery_delay,Delivery was delayed beyond the estimated timeframe.,True
+3cda01b6a2349ac9c88a9ab410eb2534,2,"Não considero que recebi o produto exatamente como imaginei, pois na imagem ilustrativa constava uma capa para a garrafa térmica, a qual não acompanhou o produto, não comprei em outra loja mais barata",negative,wrong_or_missing_item,negative,product_quality,Product did not include the thermal bottle cover shown in the picture.,True
+bc2b53da5728cdf44996ccf16bc9f785,2,Um dos cubos veio danificado(tipo amassado),negative,damaged_in_transit,negative,product_quality,One of the cubes arrived damaged and dented.,True
+acf97a6a9e69ba14150422de35fd5afe,2,"
+
+Pilha Recarregável Kit 4 Pilhas Aaa 2700 Mah 1.2v Ni Mh",neutral,other,neutral,other,Too short or unclear text,False
+5122369d525af3d4e148a9d30e97e948,3,"A cadeira é bem simples, é nova então não deu problema ainda, mas é bem barata e por essa faixa de preço não se poderia esperar nada melhor mesmo!",neutral,product_quality,positive,price_value,"Simple chair, cheap price matches the low expectations.",False
+ffc17a5c05d0802db7811dd800e99648,3,"NÃO RECEBI MEU PEDIDO AINDA , O PRAZO ERA ATÉ DIA 20/03/18. ",negative,delivery_delay,negative,delivery_delay,Order has not arrived yet and missed the delivery deadline.,True
+3ee2ef301845e87fb4c6572eaa993336,3,"gosto muito de comprar nas lojas lannister, sempre fiel no prazo de entrega, vou continuar comprando sempre que precisar. o problema foi só esse controle paralelo não funcionou mesmo.",neutral,product_quality,negative,product_quality,Non-original controller did not work at all,True
+88b68c2cd3f38d9fa50a6c10d0fe38fe,3,"Gostaria de saber como proceder para receber o produto, pois ainda o quero.",neutral,delivery_delay,neutral,delivery_delay,Customer wants to know how to receive the delayed product.,True
+04a86ddc8dc7a59bd1963915a046884e,3,O tecido não é bom.,negative,product_quality,error,error,,
+854e0f3939e7c6d85146e5638ad71aed,3,e bonita mas pensei que foce melhor,neutral,product_quality,neutral,product_quality,Product looks nice but quality is lower than expected,False
+245f8fbfd09d9d2263353db032f53e9e,3,"Puf veio com os parafusos soltos , da tampa do bau.",negative,product_quality,negative,product_quality,Pouffe arrived with loose screws on the storage lid.,True
+ba88cd4bdf8d42057d68e5f986efe90f,3,"Apenas o frete foi muito caro, mais de 100 reais. Restante bom. ",neutral,price_value,neutral,price_value,"Shipping cost was very expensive, but the rest was good.",False
+76316bd2809f185e0a111cefad46df74,3,Qdo entro no site e coloca o frete eles dizem que entregam em 1 semana mas demora mais ,negative,seller_communication,negative,delivery_delay,Delivery takes longer than the estimated time stated on the website.,True
+3697c16de989d4eaa7c02074c12564ee,3,"apesar de entregue no prazo demorou bastante. o tampo de madeira foi mal embalado e as pontas ficaram danificadas, saindo um pouco da tinta dessas extremidades. a tampa fica solta sobre os cavaletes, ",negative,damaged_in_transit,error,error,,
+51a5189ae6cb6702a01fb0601570ff8c,4,Joia pois chegou bem antes da data prevista.,positive,positive_experience,positive,positive_experience,Arrived well before the scheduled date.,False
+a9deaaeaa6837c4bad7abf29219da20d,4,"Positivo: Ótimo produto. Muito bem embalado.
+Superou as expectativas.
+Negativo: produto chegou entregue dentro do prazo, porém houve algumas ocorrências que o fizeram atrasar alguns dias.",neutral,delivery_delay,positive,positive_experience,"Great product, well packaged, exceeded expectations despite minor delivery delay.",False
+cb672f786b4ba16b55a0a56529bacea9,4,Excelente loja! Entrega tudo no prazo.,positive,positive_experience,positive,positive_experience,Praise for the store and timely delivery.,False
+1939d0b7a33c09fbd259765149b4c873,4,Produto recebido,positive,other,neutral,other,Product received without further context or feedback,False
+043f535cf817cb6248ec3edac454e20e,4,"Adorei a rapidez com que chegou o produto, só não dou as 5 estrelas por quê ainda não usei, mas tudo foi ótimo chegou em perfeito estado nem lacrado e obrigado pelo brinde muito cheiroso o óleo amei",positive,positive_experience,positive,positive_experience,"Loved the fast delivery and free gift, excellent condition.",False
+e760456fee18b5d7ef6ab72b15c29b7d,4, produtos com embalagem intecta ,positive,positive_experience,positive,positive_experience,Products arrived with intact packaging.,False
+552556655499cfbb3bee608c87f9a7a5,4,"Gostei do produto, bonito, boa qualidade... como está no site. Não teve nenhuma intercorrencia com o vendedor, tudo certinho.",positive,positive_experience,positive,positive_experience,"Product is beautiful, good quality, and matched the website description.",False
+369ac7d29d92e2fdd6ea167f74455dee,4,"Entrega super no prazo,só não usei ainda",positive,positive_experience,positive,positive_experience,"Super fast delivery on time, product not used yet.",False
+8ed5fd36f966effdf8f9035484e5b5ab,4,Produto bom.,positive,positive_experience,positive,positive_experience,Good product,False
+e5f6f0f087ea9a2f5ad56cafa82194f3,4,Ótimo produto,positive,positive_experience,positive,positive_experience,Great product,False
+0927b212112a8e2904dfb333532ce375,5,muito bom,positive,positive_experience,positive,positive_experience,Very good product,False
+7c4e209c9e46e05c0e345061a53823f2,5,"Belezinha 
+Recomendo",positive,positive_experience,positive,positive_experience,Customer is satisfied and recommends the product.,False
+9695be83ceedd5d66f60fd5696de2fc7,5,"o produto chegou no dia seguinte!!! A base é excelente, recomendp!",positive,positive_experience,positive,positive_experience,Fast delivery and excellent product quality,False
+913637e670575e7565e07801f3d97213,5,O produto é excelente e chegou bem antes do prazo. Amei comprar nessa loja,positive,positive_experience,positive,positive_experience,Excellent product arrived well before the deadline,False
+b2a694b42ac51fe76833c5d0cc0a6285,5,"OTIMO , ",positive,positive_experience,positive,positive_experience,Customer left a short positive review,False
+b56ec94fe1015ee71f6924dcba0d3b33,5,"Se contar ninguém acredita! A capa chegou ANTES do smartphone, ambos foram comprados no mesmo dia, mas a lannister nem emitiu a nota fiscal ainda.",negative,delivery_delay,negative,seller_communication,Seller failed to issue the invoice even though the product shipped.,True
+96c1893afcd35ab70a4ab03216ca25df,5,Excelente,positive,positive_experience,positive,positive_experience,Customer praised the product with no issues raised.,False
+76819285580691b11de8fcf55c74f7ed,5,"ótimo atendimento, o prazo da entrega superou minhas expectativas, o produto chegou muito bem embalado sendo preservada toda a qualidade oferecida pelo fabricante ou seja sem defeitos ou quebradura.",positive,positive_experience,positive,positive_experience,"Praise for excellent service, fast delivery, and well-packaged undamaged product.",False
+3eb08345ce1e8e9b2664f7b2f60ca079,5,CHEGOU ANTES DO PRAZO,positive,positive_experience,positive,positive_experience,Product arrived ahead of schedule,False
+fd0a433c898145c7892a407a5a9d0a58,5,"Gostei do produto, veio bem embalado, e era do jeitinho que eu imaginava. ",positive,positive_experience,positive,positive_experience,"Customer liked the product, well packaged and as expected",False
