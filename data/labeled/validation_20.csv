@@ -1,0 +1,21 @@
+review_id,review_score,review_comment_message,gold_sentiment,gold_category
+09b23ea309a83c0f0c402cfaeaaf7d6a,1,"Até hoje, 17/05/2018 ainda não recebi o produto, não consta nem a chegada a minha cidade. O pedido foi feito em 02/04/2018",negative,delivery_delay
+ce1bdb912329a875e92bcfe8081c283b,2,"Nem pude testar o produto, nem sei que bateria usá-la, manual em inglês, veio sem bateria, onde adquiri-la?",negative,seller_communication
+1792971275893870276abda12034cae4,4,Entrega rápida e bom custo benefício. Relógio automático Winner excelente. Pena que que a bússola e o termômetro do relógio Oulm sejam só enfeite. ,neutral,product_quality
+d40259c15dd53e49ca0d3a8ef3f12f02,4,"Recomendo sempre, devido ao atendimento pós compra",positive,positive_experience
+d70ebccea0c71bc11c9df308a94b213a,4,"Apesar do produto ter vindo corretamente, faltou uma tiara de cabelo que deveria fazer parte do conjunto.",negative,wrong_or_missing_item
+7237be744859151c91b68ae7e5121d5c,3,P Correio ainda não me entregou o produto,negative,delivery_delay
+de40ba8436ccad47adf4dcb73aaa5463,3,"Foi entregue antes no prazo, mas comprei 2 produtos da mesma distribuidora, cobraram 2 fretes e entregaram em dias diferentes.",neutral,price_value
+2928107a157e4be001d83ec101733c6b,3,"Paguei a taxa de entrega, mas tive que ir retirar o produto no correio, mesmo tendo enviado um e-mail, recebi uma resposta eletrônica genérica que não me ajudou em nada",negative,customer_service
+b4256a94b81ab1a53b679555e3d22155,3,bom,positive,positive_experience
+efd40569b71600fdb9dc77ec5c6b7e1b,2,produto e baixa qualidade pelo preço. Não gostei. ,negative,price_value
+a2922de074508a27c05c35b30a0da0e0,4,Chegou dias antes do esperado e produto muito bom ,positive,positive_experience
+c52c51ebdcc6d4e1213cecf8c43978ee,5,"Adorei a compra, entrega no prazo e bem embalado ",positive,positive_experience
+7e0f1dbfe47241f795a87b8608543ab1,1,O produto não foi entregue. Nem se quer chegou em casa. ,negative,delivery_delay
+998d24eac38b6ff55b0998e454bcfec7,5,Gostei muito do produto,positive,positive_experience
+bfc09a1f0c25985c969a7a048f38adda,2,O espelho veio muito arranhado péssimo. ,negative,damaged_in_transit
+30f782b1e1a220fbf8127ba92b16c2c4,3,Cumpriu com os requisitos e em um prazo menor que o previsto,positive,positive_experience
+9980f3a5664ad72cfe3d078359078397,1,Não recebi o produto...Não fui orientado....Não me ligaram....Estou muito puto!,negative,delivery_delay
+800fc0c9e6cee85231ce506306ab6d3b,3,Bonito e bem levinho.,positive,positive_experience
+b790ae0237b00dd2c0835f66d449bbad,5,"Recebi antes do prazo, a embalagem foi muito bem feita e o produto funciona corretamente.",positive,positive_experience
+f09e27e8caa28870d448eef18801ec5c,3,"No anuncio, era PERCAL, mas não é percal tem poliester.... sou alergica a poliester por isso comprei. Só nao devolvi porque irei usar no quarto do meu filho, o produto é bonito",negative,seller_communication
