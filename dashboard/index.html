@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Feedback Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Customer Feedback Dashboard</h1>
+        <p>AI-powered analysis of Brazilian e-commerce customer reviews</p>
+    </header>
+
+    <section class="upload-section">
+        <h3>Load Project Data</h3>
+        <p>Select your actual CSV files to display the results.</p>
+        <input type="file" id="dataFiles" accept=".csv" multiple>
+        <button id="loadButton">Load Data</button>
+        <p id="status">No data loaded yet.</p>
+    </section>
+
+    <nav class="tabs">
+        <button class="tab active" data-page="overview">1. Overview</button>
+        <button class="tab" data-page="complaints">2. Complaint Drivers</button>
+        <button class="tab" data-page="trust">3. Can We Trust the AI?</button>
+    </nav>
+
+    <main>
+
+        <section id="overview" class="page active">
+            <h2>Business Performance Overview</h2>
+            <div id="overviewContent">
+                <p>Load your CSV files to view the analysis.</p>
+            </div>
+        </section>
+
+        <section id="complaints" class="page">
+            <h2>Customer Complaint Drivers</h2>
+            <div id="complaintsContent">
+                <p>Complaint analysis will appear here.</p>
+            </div>
+        </section>
+
+        <section id="trust" class="page">
+            <h2>Can We Trust the AI?</h2>
+            <div id="trustContent">
+                <p>AI evaluation results will appear here.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Customer Feedback Analyzer | Olist E-commerce Dataset</p>
+        <p>Results represent the analysed sample, not the entire marketplace.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
